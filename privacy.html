@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FillButler — Privacy Policy</title>
+    <link rel="icon" href="icon.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap legal" style="padding-top: 48px">
+      <h1>Privacy Policy — FillButler</h1>
+      <p class="updated">Last updated: 15 June 2026</p>
+
+      <p>FillButler is designed to keep your data on your own device.</p>
+
+      <h2>What FillButler stores</h2>
+      <ul>
+        <li><b>Profiles</b> (column-to-field mappings, URL patterns, capture rules) — saved in the browser's extension storage (<code>storage.local</code>).</li>
+        <li><b>The CSV you load</b> and the <b>results</b> of a run — held in extension storage only for the duration of your work, so a multi-page run can resume after each form submit.</li>
+        <li><b>Your license key</b> (if you have one) — stored in <code>storage.local</code> and verified <b>offline</b> on your device. It contains the email it was issued to and an expiry date; it is <b>never</b> sent anywhere.</li>
+      </ul>
+
+      <h2>What FillButler does NOT do</h2>
+      <ul>
+        <li>It does <b>not</b> send your CSV, profiles, results, license key, or browsing data to any server or third party.</li>
+        <li>It contains <b>no</b> analytics, tracking, or telemetry.</li>
+        <li>License checks happen <b>entirely offline</b> — no activation server, no phone-home.</li>
+        <li>It does <b>not</b> read pages other than the one you explicitly run it on.</li>
+      </ul>
+
+      <h2>Permissions and why</h2>
+      <ul>
+        <li><code>storage</code> — save profiles, run state, and the offline license key locally.</li>
+        <li><code>activeTab</code> + <code>scripting</code> — inject the form-filling logic into the page you choose, when you choose.</li>
+        <li><code>webNavigation</code> — detect in-page (single-page-app) navigation during a run so fields keep filling as a multi-step form advances. Used only while a run is active; no browsing history is stored or transmitted.</li>
+        <li>Host access (<code>https://*/*</code>, <code>http://*/*</code>) — <b>optional</b>, requested per-site only when you start mapping or filling on that site.</li>
+      </ul>
+
+      <h2>Data retention and deletion</h2>
+      <p>All data lives in your browser. Removing a profile, clearing a run, removing the license, or uninstalling the extension deletes the associated data. Exported profile files are created by you and stored wherever you save them.</p>
+
+      <h2>Contact</h2>
+      <p>Questions: <a href="mailto:tiago.fernandes@integris.pt">tiago.fernandes@integris.pt</a></p>
+
+      <a class="back" href="index.html">← Back to FillButler</a>
+    </main>
+  </body>
+</html>
